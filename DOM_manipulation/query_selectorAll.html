@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Shopping list</h1>
+    <ul>
+        <li>Apples</li>
+        <li>Bananas</li>
+        <li>oranges</li>
+    </ul>
+    <script>
+        const listItems=document.querySelectorAll("li");
+        listItems.forEach(item => console.log(item));
+        listItems.forEach(item=>console.log(item.textContent));
+    </script>
+</body>
+</html>

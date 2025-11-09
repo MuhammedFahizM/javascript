@@ -1,0 +1,101 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add List Items</title>
+</head>
+<body>
+  <ul id="myList">
+    <li>Item 1</li>
+  </ul>
+
+  <button id="addButton">Add Item</button>
+
+  <script>
+    const button = document.getElementById("addButton");
+    button.addEventListener("click", () => { 
+      const newItem = document.createElement("li");
+      newItem.innerText = "New Item"; 
+      document.querySelector("ul").appendChild(newItem); 
+    });
+  </script>
+</body>
+</html> -->
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dynamic Text Display</title>
+</head>
+<body>
+
+  <h3>Type something below:</h3>
+  <input type="text" placeholder="Start typing..." />
+  <p id="displayText"></p>
+
+  <script>
+    const input = document.querySelector("input");
+    const display = document.getElementById("displayText");
+
+    input.addEventListener("input", event => {
+      display.innerText = event.target.value;
+    });
+  </script>
+
+</body>
+</html> -->
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let counter = 5; const interval = setInterval(() => {
+            console.log(counter);
+            counter--; if (counter === 0) {
+                clearInterval(interval);
+                console.log("Time's up!");
+            }
+        }, 1000);
+    </script>
+</body>
+
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Countdown</title>
+</head>
+<body>
+  <script>
+    console.log("Script started"); // check script is running
+    let counter = 5;
+
+    const interval = setInterval(() => {
+      console.log(counter);
+      counter--;
+      if (counter === 0) {
+        clearInterval(interval);
+        console.log("Time's up!");
+      }
+    }, 1000);
+  </script>
+</body>
+</html>
